@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goszakup Monitor Pro - Нұсқаулық</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; background: #f5f5f5; }
+        .container { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { color: #1a73e8; font-size: 28px; margin-bottom: 10px; }
+        h2 { color: #1a73e8; font-size: 22px; margin: 25px 0 15px; border-bottom: 2px solid #e8f0fe; padding-bottom: 8px; }
+        h3 { color: #333; font-size: 18px; margin: 20px 0 10px; }
+        .intro { background: #e8f0fe; padding: 15px; border-radius: 8px; margin: 20px 0; }
+        .feature { background: #f8f9fa; padding: 12px; border-radius: 6px; margin: 10px 0; border-left: 4px solid #1a73e8; }
+        .feature strong { color: #1a73e8; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { padding: 12px; text-align: left; border: 1px solid #ddd; }
+        th { background: #1a73e8; color: white; }
+        tr:nth-child(even) { background: #f8f9fa; }
+        .btn { display: inline-block; background: #1a73e8; color: white; padding: 10px 20px; text-decoration: none; border-radius: 6px; margin: 5px; }
+        .btn:hover { background: #1557b0; }
+        code { background: #f1f3f4; padding: 2px 6px; border-radius: 4px; font-family: monospace; color: #d93025; }
+        .check { color: #188038; }
+        .warning { color: #f9ab00; }
+        .danger { color: #d93025; }
+        ul { margin-left: 20px; margin-bottom: 15px; }
+        li { margin: 8px 0; }
+        .social { text-align: center; margin: 25px 0; padding: 20px; background: #f8f9fa; border-radius: 8px; }
+        .social a { color: #1a73e8; text-decoration: none; margin: 0 10px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🦅 Goszakup Monitor Pro</h1>
+        <p class="intro"><strong>Tender Monitor Pro</strong>-ға қош келдіңіз — Қазақстанның мемлекеттік сатып алуларында жеңіске жетуге арналған экожүйе.</p>
+        
+        <div class="social">
+            <a href="https://t.me/kzgoszakup" class="btn">📢 Telegram арна</a>
+            <a href="https://t.me/TndrKZBot" class="btn">🤗 Ботты іске қосу</a>
+        </div>
+
+        <h2>🎁 V3.0 Жаңалықтары</h2>
+        <div class="feature"><span class="check">✅</span> <strong>7 күн PRO тегін</strong> тіркелген кезде</div>
+        <div class="feature"><span class="check">✅</span> <strong>30 секундте баптау</strong> — қадамдық нұсқаулық</div>
+        <div class="feature"><span class="check">✅</span> <strong>Рефералдық бағдарлама</strong> — 90 күнге дейін PRO тегін</div>
+        <div class="feature"><span class="check">✅</span> <strong>Аптасына дайджесттер</strong> — аптаның ТОП-5 лоты</div>
+        <div class="feature"><span class="check">✅</span> <strong>Апталық PRO тариф</strong> — 5,000₸</div>
+        <div class="feature"><span class="check">✅</span> <strong>Автоматты триггерлер</strong> — жаңадан бастаушыларға көмек</div>
+
+        <h2>1. ⚡ Жылдам Бастау</h2>
+        <h3>🎯 30 Секундте Баптау</h3>
+        <ul>
+            <li>Бас мәзірде <strong>"🎯 Жылдам бастау"</strong> басыңыз</li>
+            <li>3 сұраққа жауап беріңіз (тауар, аймақ, бюджет)</li>
+            <li>Сүзгіні сақтаңыз немесе жай ғана лоттарды қабылдай беріңіз</li>
+        </ul>
+        <p><strong>Алғашқы сүзгі дайын!</strong> Лоттар 1 сағат ішінде келеді.</p>
+
+        <h3>💼 Пайдаланушы Кабинеті</h3>
+        <p>Команда <code>/start</code> немесе <strong>"🔎 Менің сүзгілерім"</strong> түймесі:</p>
+        <ul>
+            <li>Барлық белсенді сүзгілерді көру</li>
+            <li>Сүзгілерді қосу/жою</li>
+            <li>Стратегияларды баптау</li>
+        </ul>
+
+        <h3>🔍 Жылдам Іздеу</h3>
+        <ul>
+            <li><code>/search [тауар]</code> — база бойынша лезде іздеу</li>
+            <li><code>/myfilters</code> — сүзгілерді басқару</li>
+            <li><code>/strategies</code> — ақылды стратегиялар</li>
+        </ul>
+
+        <h2>2. 💎 PRO-Модульдер</h2>
+        <div class="feature">
+            <strong>🔮 Оракул (Жоспарлар)</strong><br>
+            Жоспарларды сканерлейді. Тендерді 1-2 ай бұрын біліңіз.<br>
+            <code>/plan [тауар]</code>
+        </div>
+        <div class="feature">
+            <strong>🕵️ Шпион (Бәсекелестер)</strong><br>
+            Бәсекелестер жеңген кезде хабарлама.<br>
+            <code>/spy [БИН]</code>
+        </div>
+        <div class="feature">
+            <strong>🚨 Радар (РНУ)</strong><br>
+            "Қара тізімді" тексеру.<br>
+            <code>/check [БИН]</code>
+        </div>
+
+        <h2>3. 🧠 Ақылды Стратегиялар</h2>
+        <p><em>(Тек PRO-да)</em></p>
+        <p>Қосу: <strong>💼 Кабинет</strong> → <strong>⚡ Стратегиялар</strong>:</p>
+        <ul>
+            <li>💎 <strong>Margin Hunter</strong>: Маржа > 15%</li>
+            <li>🦈 <strong>Blue Ocean</strong>: Бәсеке төмен</li>
+            <li>♻️ <strong>Scavenger</strong>: Қайта жарияланғандар</li>
+            <li>📉 <strong>Dumping Alert</strong>: Төмен бағалар</li>
+            <li>🔥 <strong>Sprinter</strong>: Шұғыл (&lt;3 күн)</li>
+        </ul>
+
+        <h2>4. 🛠 Құралдар</h2>
+        <h3>🧮 Маржа Калькуляторы</h3>
+        <p>Мәзір <strong>"🛠 Құралдар"</strong> → <strong>"🧮 Калькулятор"</strong>:</p>
+        <ul>
+            <li>Тендер сомасын енгізіңіз</li>
+            <li>Шығындарды көрсетіңіз</li>
+            <li>Таза пайда мен ROI алыңыз</li>
+        </ul>
+
+        <h3>📤 Excel Есептер (PRO)</h3>
+        <p>Мәзір <strong>"🛠 Құралдар"</strong> → <strong>"📤 Есепті жүктеу"</strong>:</p>
+        <ul>
+            <li>30 күндегі барлық лоттар тарихы</li>
+            <li>Статус бойынша сүзгілеу</li>
+            <li>.xlsx форматы талдау үшін</li>
+        </ul>
+
+        <h3>📇 Тапсырыс беруші Рейтингі (PRO)</h3>
+        <p>Әр хабарламада — <strong>сенімділік талдауы</strong>:</p>
+        <ul>
+            <li><span class="check">✅</span> Жасыл — төмен тәуекел</li>
+            <li><span class="warning">⚠️</span> Сары — орташа тәуекел</li>
+            <li><span class="danger">🔴</span> Қызыл — жоғары тәуекел</li>
+        </ul>
+
+        <h3>💬 Пікір Қалдыру</h3>
+        <p>Команда <code>/feedback</code>: <strong>+1 күн PRO</strong> за опубликованный отзыв</p>
+
+        <h2>5. 👥 Рефералдық Бағдарлама</h2>
+        <h3>🎁 PRO-ны Тегін Алыңыз!</h3>
+        <p><strong>Сілтемеңіз:</strong></p>
+        <ol>
+            <li>Команда <code>/refer</code></li>
+            <li>Сілтемені көшіріңіз</li>
+            <li>Достарыңызға жіберіңіз</li>
+        </ol>
+        <p><strong>Бонустар:</strong></p>
+        <ul>
+            <li>🎁 <strong>Досқа:</strong> +3 күн PRO тегін</li>
+            <li>💰 <strong>Сізге:</strong> Әр дос үшін +7 күн PRO</li>
+            <li>🏆 <strong>5 дос:</strong> +60 күн PRO</li>
+            <li>🏆 <strong>10 дос:</strong> +90 күн PRO</li>
+        </ul>
+        <p><strong>Прогресс:</strong> Команда <code>/contest</code> — мәртебені бақылау</p>
+
+        <h2>6. 💰 Тарифтер және Төлем</h2>
+        <table>
+            <tr>
+                <th>Мүмкіндік</th>
+                <th>FREE</th>
+                <th>PRO Апта</th>
+                <th>PRO Ай</th>
+            </tr>
+            <tr>
+                <td>Лоттар/күн</td>
+                <td>10</td>
+                <td>50</td>
+                <td>∞</td>
+            </tr>
+            <tr>
+                <td>Жаңарту</td>
+                <td>5 мин</td>
+                <td>30 сек</td>
+                <td>30 сек</td>
+            </tr>
+            <tr>
+                <td>PRO-модульдер</td>
+                <td>❌</td>
+                <td>✅</td>
+                <td>✅</td>
+            </tr>
+            <tr>
+                <td>Excel есептер</td>
+                <td>❌</td>
+                <td>✅</td>
+                <td>✅</td>
+            </tr>
+            <tr>
+                <td>Тапсырыс беруші рейтингі</td>
+                <td>❌</td>
+                <td>✅</td>
+                <td>✅</td>
+            </tr>
+            <tr>
+                <td><strong>Баға</strong></td>
+                <td><strong>0₸</strong></td>
+                <td><strong>5,000₸</strong></td>
+                <td><strong>15,000₸</strong></td>
+            </tr>
+        </table>
+
+        <div class="feature">
+            <strong>🎁 Тегін Триал</strong><br>
+            Тіркелген кезде 7 күн PRO тегін!
+        </div>
+
+        <h3>👉 Қалай активтендіру:</h3>
+        <ol>
+            <li><code>/pay</code> басыңыз</li>
+            <li>Тарифті таңдаңыз</li>
+            <li>Kaspi немесе Telegram Stars арқылы төлеңіз</li>
+            <li>PRO автоматты түрде қосылады</li>
+        </ol>
+
+        <p><strong>Байланыс:</strong> WhatsApp: +7 771 977 23 66 | Telegram: @Project_Admin_KZ</p>
+
+        <h2>7. 📊 Дайджесттер және Хабарламалар</h2>
+        <h3>📈 Апталық Дайджест</h3>
+        <p><strong>Әр дүйсенбіде 10:00-де:</strong></p>
+        <ul>
+            <li>Аптаның ТОП-5 лоты</li>
+            <li>Жалпы статистика</li>
+            <li>Тиімді лоттардың орташа маржасы</li>
+        </ul>
+        <p><strong>Кімге:</strong> Белсенді қолданушыларға (апта ішінде сүзгі қосқандар)</p>
+        <p><strong>Өшіру:</strong> Хабарламадағы «🔕 Дайджестті өшіру» түймесі</p>
+
+        <h3>🔔 Триггерлік Хабарламалар</h3>
+        <ul>
+            <li><strong>Күн 0:</strong> «Сүзгі белсендірілді!»</li>
+            <li><strong>Күн 1:</strong> «Лимитті ұлғайтқыңыз келе ме?»</li>
+            <li><strong>Күн 3:</strong> Қолданушы кейсі</li>
+            <li><strong>Күн 7:</strong> FOMO («12 лотты жіберіп алдыңыз»)</li>
+            <li><strong>Күн 14:</strong> Жеке ұсыныс</li>
+        </ul>
+
+        <h2>❓ Жиі Қойылатын Сұрақтар</h2>
+        <div class="feature">
+            <strong>С: PRO-ны қалай тегін алуға болады?</strong><br>
+            Ж: Рефералдық бағдарламаға қатысыңыз (<code>/refer</code>). 5 дос = 60 күн PRO.
+        </div>
+        <div class="feature">
+            <strong>С: Сатып алмас бұрын көруге бола ма?</strong><br>
+            Ж: Иә! Тіркелген кезде 7 күн PRO тегін.
+        </div>
+        <div class="feature">
+            <strong>С: Ұнамаса не істеу керек?</strong><br>
+            Ж: Ешқандай тәуекел жоқ. 7 күннен кейін FREE тарифке ораласыз.
+        </div>
+        <div class="feature">
+            <strong>С: Дайджесттерді қалай өшіруге болады?</strong><br>
+            Ж: Кез келген дайджесттегі «🔕 Дайджестті өшіру» түймесін басыңыз.
+        </div>
+        <div class="feature">
+            <strong>С: Kaspi Red арқылы төлеуге бола ма?</strong><br>
+            Ж: Иә, рассрочка рәсімдеу үшін @Project_Admin_KZ жазыңыз.
+        </div>
+
+        <div class="social">
+            <h3>📱 Әлеуметтік Желілер</h3>
+            <p>
+                <a href="https://instagram.com/tndr_kz">Instagram</a> •
+                <a href="https://t.me/kzgoszakup">Telegram арна</a> •
+                <a href="https://t.me/TndrKZBot">Бот</a>
+            </p>
+        </div>
+
+        <p style="text-align: center; color: #666; margin-top: 30px; padding-top: 20px; border-top: 1px solid #ddd;">
+            Tender Monitor Pro V3.0 © 2026 | Барлық құқықтар қорғалған
+        </p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goszakup Monitor Pro - Руководство</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; background: #f5f5f5; }
+        .container { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { color: #1a73e8; font-size: 28px; margin-bottom: 10px; }
+        h2 { color: #1a73e8; font-size: 22px; margin: 25px 0 15px; border-bottom: 2px solid #e8f0fe; padding-bottom: 8px; }
+        h3 { color: #333; font-size: 18px; margin: 20px 0 10px; }
+        .intro { background: #e8f0fe; padding: 15px; border-radius: 8px; margin: 20px 0; }
+        .feature { background: #f8f9fa; padding: 12px; border-radius: 6px; margin: 10px 0; border-left: 4px solid #1a73e8; }
+        .feature strong { color: #1a73e8; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { padding: 12px; text-align: left; border: 1px solid #ddd; }
+        th { background: #1a73e8; color: white; }
+        tr:nth-child(even) { background: #f8f9fa; }
+        .btn { display: inline-block; background: #1a73e8; color: white; padding: 10px 20px; text-decoration: none; border-radius: 6px; margin: 5px; }
+        .btn:hover { background: #1557b0; }
+        code { background: #f1f3f4; padding: 2px 6px; border-radius: 4px; font-family: monospace; color: #d93025; }
+        .check { color: #188038; }
+        .warning { color: #f9ab00; }
+        .danger { color: #d93025; }
+        ul { margin-left: 20px; margin-bottom: 15px; }
+        li { margin: 8px 0; }
+        .social { text-align: center; margin: 25px 0; padding: 20px; background: #f8f9fa; border-radius: 8px; }
+        .social a { color: #1a73e8; text-decoration: none; margin: 0 10px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🦅 Goszakup Monitor Pro</h1>
+        <p class="intro">Добро пожаловать в <strong>Tender Monitor Pro</strong> — вашу цифровую экосистему для победы в госзакупках Казахстана.</p>
+        
+        <div class="social">
+            <a href="https://t.me/kzgoszakup" class="btn">📢 Telegram канал</a>
+            <a href="https://t.me/TndrKZBot" class="btn">🤗 Запустить бота</a>
+        </div>
+
+        <h2>🎁 Что Нового в V3.0?</h2>
+        <div class="feature"><span class="check">✅</span> <strong>7 дней PRO бесплатно</strong> при регистрации</div>
+        <div class="feature"><span class="check">✅</span> <strong>Пошаговый онбординг</strong> — настройка за 30 секунд</div>
+        <div class="feature"><span class="check">✅</span> <strong>Реферальная программа</strong> — до 90 дней PRO бесплатно</div>
+        <div class="feature"><span class="check">✅</span> <strong>Еженедельные дайджесты</strong> — ТОП-5 лотов недели</div>
+        <div class="feature"><span class="check">✅</span> <strong>Недельный тариф PRO</strong> — 5,000₸ вместо 15,000₸</div>
+        <div class="feature"><span class="check">✅</span> <strong>Автоматические триггеры</strong> — помощь новичкам</div>
+
+        <h2>1. ⚡ Быстрый Старт</h2>
+        <h3>🎯 Онбординг за 30 секунд</h3>
+        <ul>
+            <li>Нажмите кнопку <strong>"🎯 Быстрый старт"</strong> в главном меню</li>
+            <li>Ответьте на 3 вопроса (товар, регион, бюджет)</li>
+            <li>Сохраните фильтр или просто начните получать лоты</li>
+        </ul>
+        <p><strong>Ваш первый фильтр готов!</strong> Лоты придут в течение часа.</p>
+
+        <h3>💼 Кабинет пользователя</h3>
+        <p>Команда <code>/start</code> или кнопка <strong>"🔎 Мои Фильтры"</strong>:</p>
+        <ul>
+            <li>Просмотр всех активных фильтров</li>
+            <li>Добавление/удаление фильтров</li>
+            <li>Настройка стратегий</li>
+        </ul>
+
+        <h3>🔍 Быстрый поиск</h3>
+        <ul>
+            <li><code>/search [товар]</code> — мгновенный поиск по базе</li>
+            <li><code>/myfilters</code> — управление фильтрами</li>
+            <li><code>/strategies</code> — умные стратегии</li>
+        </ul>
+
+        <h2>2. 💎 PRO-Модули</h2>
+        <div class="feature">
+            <strong>🔮 Оракул (Планы)</strong><br>
+            Сканирует годовые планы. Узнайте о закупке за 1-2 месяца.<br>
+            <code>/plan [товар]</code>
+        </div>
+        <div class="feature">
+            <strong>🕵️ Шпион (Конкуренты)</strong><br>
+            Уведомления о победах конкурентов.<br>
+            <code>/spy [БИН]</code>
+        </div>
+        <div class="feature">
+            <strong>🚨 Радар (РНУ)</strong><br>
+            Проверка на "Черный список".<br>
+            <code>/check [БИН]</code>
+        </div>
+
+        <h2>3. 🧠 Умные Стратегии</h2>
+        <p><em>(Только в PRO)</em></p>
+        <p>Включите в меню <strong>💼 Кабинет</strong> → <strong>⚡ Стратегии</strong>:</p>
+        <ul>
+            <li>💎 <strong>Margin Hunter</strong>: Маржа > 15%</li>
+            <li>🦈 <strong>Blue Ocean</strong>: Мало конкурентов</li>
+            <li>♻️ <strong>Scavenger</strong>: Переобъявленные лоты</li>
+            <li>📉 <strong>Dumping Alert</strong>: Аномально низкие цены</li>
+            <li>🔥 <strong>Sprinter</strong>: Срочные закупки (&lt;3 дней)</li>
+        </ul>
+
+        <h2>4. 🛠 Инструменты</h2>
+        <h3>🧮 Калькулятор Маржи</h3>
+        <p>Меню <strong>"🛠 Инструменты"</strong> → <strong>"🧮 Калькулятор"</strong>:</p>
+        <ul>
+            <li>Введите сумму тендера</li>
+            <li>Укажите расходы</li>
+            <li>Получите расчёт чистой прибыли и ROI</li>
+        </ul>
+
+        <h3>📤 Excel Отчёты (PRO)</h3>
+        <p>Меню <strong>"🛠 Инструменты"</strong> → <strong>"📤 Скачать отчёт"</strong>:</p>
+        <ul>
+            <li>История всех лотов за 30 дней</li>
+            <li>Фильтрация по статусам</li>
+            <li>Формат .xlsx для анализа</li>
+        </ul>
+
+        <h3>📇 Рейтинг Заказчика (PRO)</h3>
+        <p>В каждом уведомлении — <strong>анализ надёжности</strong>:</p>
+        <ul>
+            <li><span class="check">✅</span> Зелёный — низкий риск</li>
+            <li><span class="warning">⚠️</span> Жёлтый — средний риск</li>
+            <li><span class="danger">🔴</span> Красный — высокий риск</li>
+        </ul>
+
+        <h3>💬 Оставить отзыв</h3>
+        <p>Команда <code>/feedback</code>: <strong>+1 день PRO</strong> за опубликованный отзыв</p>
+
+        <h2>5. 👥 Реферальная Программа</h2>
+        <h3>🎁 Зарабатывайте PRO бесплатно!</h3>
+        <p><strong>Ваша реферальная ссылка:</strong></p>
+        <ol>
+            <li>Команда <code>/refer</code></li>
+            <li>Скопируйте ссылку</li>
+            <li>Отправьте друзьям</li>
+        </ol>
+        <p><strong>Бонусы:</strong></p>
+        <ul>
+            <li>🎁 <strong>Другу:</strong> +3 дня PRO бесплатно</li>
+            <li>💰 <strong>Вам:</strong> +7 дней PRO за каждого друга</li>
+            <li>🏆 <strong>5 друзей:</strong> +60 дней PRO</li>
+            <li>🏆 <strong>10 друзей:</strong> +90 дней PRO</li>
+        </ul>
+        <p><strong>Прогресс:</strong> Команда <code>/contest</code> — отслеживайте статус</p>
+
+        <h2>6. 💰 Тарифы и Оплата</h2>
+        <table>
+            <tr>
+                <th>Функция</th>
+                <th>FREE</th>
+                <th>PRO Неделя</th>
+                <th>PRO Месяц</th>
+            </tr>
+            <tr>
+                <td>Лимит лотов/день</td>
+                <td>10</td>
+                <td>50</td>
+                <td>∞</td>
+            </tr>
+            <tr>
+                <td>Обновление</td>
+                <td>5 мин</td>
+                <td>30 сек</td>
+                <td>30 сек</td>
+            </tr>
+            <tr>
+                <td>PRO-модули</td>
+                <td>❌</td>
+                <td>✅</td>
+                <td>✅</td>
+            </tr>
+            <tr>
+                <td>Excel отчёты</td>
+                <td>❌</td>
+                <td>✅</td>
+                <td>✅</td>
+            </tr>
+            <tr>
+                <td>Рейтинг заказчика</td>
+                <td>❌</td>
+                <td>✅</td>
+                <td>✅</td>
+            </tr>
+            <tr>
+                <td><strong>Цена</strong></td>
+                <td><strong>0₸</strong></td>
+                <td><strong>5,000₸</strong></td>
+                <td><strong>15,000₸</strong></td>
+            </tr>
+        </table>
+
+        <div class="feature">
+            <strong>🎁 Бесплатный триал</strong><br>
+            7 дней PRO бесплатно при первой регистрации!
+        </div>
+
+        <h3>👉 Как активировать:</h3>
+        <ol>
+            <li>Нажмите <code>/pay</code></li>
+            <li>Выберите тариф</li>
+            <li>Оплатите через Kaspi или Telegram Stars</li>
+            <li>PRO активируется автоматически</li>
+        </ol>
+
+        <p><strong>Контакты:</strong> WhatsApp: +7 771 977 23 66 | Telegram: @Project_Admin_KZ</p>
+
+        <h2>7. 📊 Дайджесты и Уведомления</h2>
+        <h3>📈 Еженедельный дайджест</h3>
+        <p><strong>Каждый понедельник в 10:00:</strong></p>
+        <ul>
+            <li>ТОП-5 лотов недели</li>
+            <li>Общая статистика</li>
+            <li>Средняя маржа выгодных лотов</li>
+        </ul>
+        <p><strong>Кому:</strong> Активным пользователям (кто добавил фильтр за неделю)</p>
+        <p><strong>Отключить:</strong> Кнопка «🔕 Отключить дайджесты» в сообщении</p>
+
+        <h3>🔔 Триггерные сообщения</h3>
+        <ul>
+            <li><strong>День 0:</strong> «Фильтр активирован!»</li>
+            <li><strong>День 1:</strong> «Хотите увеличить лимит?»</li>
+            <li><strong>День 3:</strong> Кейс пользователя</li>
+            <li><strong>День 7:</strong> FOMO («Вы пропустили 12 лотов»)</li>
+            <li><strong>День 14:</strong> Персональное предложение</li>
+        </ul>
+
+        <h2>❓ Частые Вопросы</h2>
+        <div class="feature">
+            <strong>Q: Как получить PRO бесплатно?</strong><br>
+            A: Участвуйте в реферальной программе (<code>/refer</code>). 5 друзей = 60 дней PRO.
+        </div>
+        <div class="feature">
+            <strong>Q: Можно ли попробовать перед покупкой?</strong><br>
+            A: Да! 7 дней PRO бесплатно при первой регистрации.
+        </div>
+        <div class="feature">
+            <strong>Q: Что если мне не понравится?</strong><br>
+            A: Никаких рисков. Через 7 дней вернётесь на FREE тариф.
+        </div>
+        <div class="feature">
+            <strong>Q: Как отключить дайджесты?</strong><br>
+            A: Кнопка «🔕 Отключить дайджесты» в любом дайджесте.
+        </div>
+        <div class="feature">
+            <strong>Q: Можно ли оплатить Kaspi Red?</strong><br>
+            A: Да, напишите @Project_Admin_KZ для оформления рассрочки.
+        </div>
+
+        <div class="social">
+            <h3>📱 Социальные Сети</h3>
+            <p>
+                <a href="https://instagram.com/tndr_kz">Instagram</a> •
+                <a href="https://t.me/kzgoszakup">Telegram канал</a> •
+                <a href="https://t.me/TndrKZBot">Бот</a>
+            </p>
+        </div>
+
+        <p style="text-align: center; color: #666; margin-top: 30px; padding-top: 20px; border-top: 1px solid #ddd;">
+            Tender Monitor Pro V3.0 © 2026 | Все права защищены
+        </p>
+    </div>
+</body>
+</html>
